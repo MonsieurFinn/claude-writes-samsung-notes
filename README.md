@@ -1,4 +1,6 @@
-# Samsung Notes Skill für Claude Code
+# Claude writes Samsung Notes
+
+**Claude schreibt echte Samsung-Notes-Dateien selbst** – nicht nur lesen, sondern neue Notizen erstellen und PDFs ausfüllen.
 
 **Deutsch** · [English](#english)
 
@@ -20,7 +22,7 @@ Ein [Claude-Code](https://claude.com/claude-code)-Skill, mit dem Claude **echte 
 Voraussetzungen: [Claude Code](https://claude.com/claude-code) (Desktop-App oder CLI), Python 3.10 oder neuer, Git.
 
 ```bash
-git clone https://github.com/MonsieurFinn/samsung-notes-skill.git ~/.claude/skills/samsung-notes
+git clone https://github.com/MonsieurFinn/claude-writes-samsung-notes.git ~/.claude/skills/samsung-notes
 pip install -r ~/.claude/skills/samsung-notes/requirements.txt
 ```
 
@@ -74,7 +76,9 @@ MIT, siehe [LICENSE](LICENSE). Die Schriften in `fonts/` stehen unter der SIL Op
 ---
 
 <a name="english"></a>
-# Samsung Notes Skill for Claude Code (English)
+# Claude writes Samsung Notes (English)
+
+**Claude creates real Samsung Notes files itself** – not just reading them, but writing new notes and filling in PDFs.
 
 > **Unofficial.** This project is not affiliated with, endorsed by or reviewed by Samsung. "Samsung", "Galaxy" and "Samsung Notes" are trademarks of Samsung Electronics Co., Ltd. The `.sdocx` file format is not officially documented; these tools are based on independent analysis of sample files.
 
@@ -96,7 +100,7 @@ The skill's instructions and messages are in German, but Claude will answer you 
 Requirements: [Claude Code](https://claude.com/claude-code) (desktop app or CLI), Python 3.10 or newer, Git.
 
 ```bash
-git clone https://github.com/MonsieurFinn/samsung-notes-skill.git ~/.claude/skills/samsung-notes
+git clone https://github.com/MonsieurFinn/claude-writes-samsung-notes.git ~/.claude/skills/samsung-notes
 pip install -r ~/.claude/skills/samsung-notes/requirements.txt
 ```
 
