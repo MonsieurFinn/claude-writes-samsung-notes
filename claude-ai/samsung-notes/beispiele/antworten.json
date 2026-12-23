@@ -1,0 +1,5 @@
+{"eintraege": [
+  {"seite": 1, "zelle": [0, 1, 1], "text": "Antwort in Tabellenzelle"},
+  {"seite": 1, "rect": [400, 700, 412, 712], "kreuz": true},
+  {"seite": 1, "zelle": [0, 2, 2], "kreuz": true}
+]}

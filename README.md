@@ -30,6 +30,10 @@ Unter Windows ist `~` dein Benutzerordner, also `C:\Users\<Name>\.claude\skills\
 
 Danach Claude Code neu starten. Der Skill heißt `samsung-notes`.
 
+## Für normale claude.ai-Chats
+
+Ohne Claude Code geht es mit dem Paket im Ordner [`claude-ai/`](claude-ai/README.md): ZIP herunterladen ([samsung-notes.zip](https://github.com/MonsieurFinn/claude-writes-samsung-notes/releases/latest/download/samsung-notes.zip)) und auf claude.ai unter **Anpassen → Skills** hochladen. Die Anleitung steht dort.
+
 ## Benutzung
 
 - Schreib z. B. „Mach mir einen Lernzettel zur Photosynthese **als Samsung Notiz**“. Claude erzeugt eine `.sdocx`-Datei im Ordner `ausgaben/` deines Arbeitsordners.
@@ -67,6 +71,7 @@ python tools/pdf_note.py fill beispiele/arbeitsblatt.pdf beispiele/arbeitsblatt_
 | `tools/selbsttest.py` | Selbsttest ohne Tablet (`python tools/selbsttest.py`) |
 | `vorlagen/` | Neutrale Vorlagen, aus denen die Werkzeuge bauen |
 | `beispiele/` | Beispiel-Arbeitsblatt und JSON-Dateien |
+| `claude-ai/` | Paket für normale claude.ai-Chats (Inhalt der ZIP) |
 | `fonts/` | Noto Sans für die Textbreiten-Messung (SIL OFL 1.1); optional `Roboto-Regular.ttf` und `Roboto-Bold.ttf` selbst hineinlegen, dann misst der Textmarker genauer |
 
 ## Lizenz
@@ -105,6 +110,10 @@ pip install -r ~/.claude/skills/samsung-notes/requirements.txt
 ```
 
 On Windows, `~` is your user folder, e.g. `C:\Users\<name>\.claude\skills\samsung-notes`. Restart Claude Code afterwards. The skill is called `samsung-notes`.
+
+## For regular claude.ai chats
+
+Without Claude Code, use the package in [`claude-ai/`](claude-ai/README.md): download [samsung-notes.zip](https://github.com/MonsieurFinn/claude-writes-samsung-notes/releases/latest/download/samsung-notes.zip) and upload it on claude.ai under **Customize → Skills**.
 
 ## Usage
 

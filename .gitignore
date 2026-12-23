@@ -13,3 +13,5 @@ Thumbs.db
 *.pdf
 !vorlagen/*.sdocx
 !beispiele/*.pdf
+!claude-ai/samsung-notes/vorlagen/*.sdocx
+*.zip

@@ -255,6 +255,13 @@ class TextBox:
         # Text-Unterblock: u32 groesse, u32 zeichen, utf16 text, Zeichen-Spans, Absatz-Spans, ...
         # Er endet immer genau 5 Bytes vor dem Ende des Textblocks.
         o = self.b3
+        # Neuere Samsung-Notes-Versionen haengen dahinter weitere Felder an (Ende - 6, - 10 ...); die Position
+        # des Unterblocks steht aber immer im Kopf des Textblocks (u32 bei +6).
+        i = o + u32(self.rec, o + 6)
+        if o + 10 <= i < o + u32(self.rec, o) - 8:
+            sub, n = u32(self.rec, i), u32(self.rec, i + 4)
+            if i + sub <= o + u32(self.rec, o) and 2 * n + 8 < sub:
+                return i, n
         end = o + u32(self.rec, o) - 5
         for i in range(o + 4, end - 8):
             sub = u32(self.rec, i)

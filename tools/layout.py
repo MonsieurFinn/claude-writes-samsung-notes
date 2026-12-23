@@ -1,8 +1,8 @@
 """Berechnet Textfeld-Groessen so, dass der Text knapp hineinpasst (kein blauer Ueberlauf-Haken).
 
 Kalibriert an Feldern, die in Samsung Notes von Hand passend gezogen wurden:
-  1 Schriftgroessen-Einheit = U Seiten-Pixel, Zeilenhoehe = 1.17 * U * groesse
-  Hoehe  = PAD_Y + zeilen * 1.17 * U * groesse
+  1 Schriftgroessen-Einheit = U Seiten-Pixel, Zeilenhoehe = LINE * U * groesse
+  Hoehe  = PAD_Y + zeilen * LINE * U * groesse
   Breite = PAD_X + textbreite (gemessen mit Noto Sans, auf Samsungs Schrift skaliert)
 """
 from functools import lru_cache
@@ -10,7 +10,7 @@ from pathlib import Path
 from PIL import ImageFont
 
 U = 5.81            # Seiten-Pixel pro Schriftgroessen-Einheit
-LINE = 1.17         # Zeilenhoehe in em
+LINE = 1.195        # Zeilenhoehe in em (am Tablet an 7- bis 11-zeiligen Feldern gemessen; 1.17 -> blaue Ecke)
 PAD_Y = 46.0        # Innenrand oben + unten (gemessen ~44-46)
 PAD_X = 93.0        # Innenrand links + rechts (16 * U)
 WIDTH_FACTOR = 0.86 # Samsung-Schrift ist schmaler als Noto Sans

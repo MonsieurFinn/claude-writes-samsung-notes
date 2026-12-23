@@ -1,0 +1,15 @@
+{
+ "absaetze": [
+  {"text": "Lernzettel: Photosynthese", "size": 12, "bold": true, "farbe": "#3396FF"},
+  {"text": "Pflanzen bauen aus Licht, Wasser und CO2 Traubenzucker auf.", "markiert": [[22, 27, "#FFF400"]]},
+  {"text": "Ort: Chloroplasten", "liste": "punkt"},
+  {"text": "Produkt: Glucose und Sauerstoff", "liste": "punkt", "fett": [[9, 16]]},
+  {"text": "Lichtreaktion", "liste": "nummer", "nummer": 1},
+  {"text": "Calvin-Zyklus", "liste": "nummer", "nummer": 2},
+  {"text": "Formel lernen", "liste": "check"},
+  {"text": "Skizze anschauen", "liste": "check_erledigt"}
+ ],
+ "textfelder": [
+  {"text": "6 CO2 + 6 H2O -> C6H12O6 + 6 O2", "x": 1050, "y": 300, "size": 7, "max_breite": 700}
+ ]
+}
